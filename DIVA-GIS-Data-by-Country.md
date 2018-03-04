@@ -1,6 +1,6 @@
 ### Afghanistan
-[AFG_adm0.topo.json](https://github.com/piwodlaiwo/TopoJSON-Data/blob/master/diva-gis/AFG_adm/AFG_adm0.topo.json)
-[AFG_adm1.topo.json](https://github.com/piwodlaiwo/TopoJSON-Data/blob/master/diva-gis/AFG_adm/AFG_adm1.topo.json)
+[AFG_adm0.topo.json](https://github.com/piwodlaiwo/TopoJSON-Data/blob/master/diva-gis/AFG_adm/AFG_adm0.topo.json)  
+[AFG_adm1.topo.json](https://github.com/piwodlaiwo/TopoJSON-Data/blob/master/diva-gis/AFG_adm/AFG_adm1.topo.json)\
 [AFG_adm2.topo.json](https://github.com/piwodlaiwo/TopoJSON-Data/blob/master/diva-gis/AFG_adm/AFG_adm2.topo.json)
 
 ### Åland Islands
